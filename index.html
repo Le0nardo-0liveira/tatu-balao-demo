@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tatu Balão, buffet infantil (site de demonstração)</title>
+<meta name="description" content="Site de demonstração de um buffet infantil fictício. Este buffet não existe.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2b3a">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+<noscript><style>form,.pacote .botao{display:none!important}</style></noscript>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <p class="aviso">Site de demonstração: este buffet não existe</p>
+  <div class="barra largura">
+    <a class="marca" href="#inicio"><img src="img/logo.svg" alt="" width="40" height="44">Tatu Balão</a>
+    <nav aria-label="Seções">
+      <a href="#fotos">Fotos</a>
+      <a href="#pacotes">Pacotes</a>
+      <a href="#espaco">Espaço</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="botao botao-topo" href="#orcamento">Pedir orçamento</a>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="hero" id="inicio">
+    <div class="largura hero-grade">
+      <div class="hero-texto">
+        <h1>Tatu Balão</h1>
+        <p>Buffet infantil com brinquedos, comida e bolo no mesmo lugar.</p>
+        <a class="botao" id="cta-hero" href="#orcamento">Pedir orçamento</a>
+      </div>
+      <picture>
+        <source srcset="img/tatu-balao-parado.svg" media="(prefers-reduced-motion: reduce)">
+        <img class="hero-arte" src="img/tatu-balao.svg" width="640" height="724" alt="Ilustração de um tatu sorridente voando preso a um grande balão vermelho">
+      </picture>
+    </div>
+  </section>
+
+  <section class="secao largura" id="fotos">
+    <h2>Como é a festa</h2>
+    <p class="nota">Ilustrações no lugar das fotos. Em um site real, aqui entram fotos do próprio buffet.</p>
+    <div class="galeria">
+      <figure class="g-brinquedao"><img src="img/brinquedao.svg" width="800" height="800" loading="lazy" alt="Ilustração de um brinquedão com escorregador e piscina de bolinhas"><figcaption>Brinquedão</figcaption></figure>
+      <figure class="g-salao"><img src="img/salao.svg" width="800" height="400" loading="lazy" alt="Ilustração de um salão com três mesas, janelas e bandeirinhas"><figcaption>Salão</figcaption></figure>
+      <figure><img src="img/bolo.svg" width="400" height="400" loading="lazy" alt="Ilustração de um bolo de dois andares com uma vela"><figcaption>Bolo</figcaption></figure>
+      <figure class="g-comidinhas"><img src="img/comidinhas.svg" width="400" height="400" loading="lazy" alt="Ilustração de coxinhas, brigadeiros e um copo de suco"><figcaption>Comidinhas</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="faixa-ceu" id="pacotes">
+    <div class="secao largura">
+      <h2>Três tamanhos de festa</h2>
+      <p class="nota">Todos têm 4 horas de festa, brinquedão liberado, salgados, suco e refrigerante. Os preços são exemplos.</p>
+      <div class="pacotes">
+        <article class="pacote">
+          <p class="balao balao-p"><span>até <b>40</b> convidados</span></p>
+          <h3>Quintal</h3>
+          <p class="preco"><small>Preço de exemplo</small> R$ 2.900</p>
+          <ul>
+            <li>Bolo simples</li>
+            <li>2 tipos de doce</li>
+            <li>1 monitor no brinquedão</li>
+            <li class="nao">Sem decoração</li>
+            <li class="nao">Sem jantar para adultos</li>
+          </ul>
+          <button class="botao botao-linha" type="button" data-pacote="quintal">Escolher Quintal</button>
+        </article>
+        <article class="pacote">
+          <p class="balao balao-m"><span>até <b>80</b> convidados</span></p>
+          <h3>Praça</h3>
+          <p class="preco"><small>Preço de exemplo</small> R$ 4.900</p>
+          <ul>
+            <li>Bolo decorado</li>
+            <li>4 tipos de doce</li>
+            <li>2 monitores no brinquedão</li>
+            <li>Decoração com balões</li>
+            <li class="nao">Sem jantar para adultos</li>
+          </ul>
+          <button class="botao botao-linha" type="button" data-pacote="praca">Escolher Praça</button>
+        </article>
+        <article class="pacote">
+          <p class="balao balao-g"><span>até <b>120</b> convidados</span></p>
+          <h3>Parque</h3>
+          <p class="preco"><small>Preço de exemplo</small> R$ 7.200</p>
+          <ul>
+            <li>Bolo decorado de 2 andares</li>
+            <li>6 tipos de doce</li>
+            <li>3 monitores no brinquedão</li>
+            <li>Decoração com o tema escolhido</li>
+            <li>Jantar para adultos</li>
+          </ul>
+          <button class="botao botao-linha" type="button" data-pacote="parque">Escolher Parque</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao largura espaco" id="espaco">
+    <img src="img/fachada.svg" width="800" height="560" loading="lazy" alt="Ilustração da fachada amarela do buffet, com porta verde e balões no telhado">
+    <div>
+      <h2>O espaço</h2>
+      <dl>
+        <div><dt>Capacidade</dt><dd>Até 120 convidados, somando adultos e crianças</dd></div>
+        <div><dt>Endereço fictício</dt><dd>Rua do Balão Vermelho, s/nº<br>Bairro Inventado, Cidade Exemplo<br>CEP 00000-000</dd></div>
+        <div><dt>Horários (exemplo)</dt><dd>Das 12h às 16h ou das 18h às 22h</dd></div>
+        <div><dt>Acessibilidade (exemplo)</dt><dd>Entrada sem degrau, banheiro adaptado e monitor para acompanhar no brinquedão</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="secao largura duvidas" id="duvidas">
+    <div>
+      <h2>Perguntas frequentes</h2>
+      <p class="nota">Respostas de exemplo. Cada buffet tem as suas regras.</p>
+    </div>
+    <div class="perguntas">
+      <details><summary>Criança conta como convidado?</summary><p>Sim, a partir de 3 anos. Bebês menores não entram na conta.</p></details>
+      <details><summary>Posso levar o meu bolo?</summary><p>Pode. Avise ao pedir o orçamento, para combinar o horário de entrega.</p></details>
+      <details><summary>E se vier mais gente do que o combinado?</summary><p>Avise até 5 dias antes da festa. Se passar do limite do pacote, vale o preço do pacote seguinte. A casa recebe até 120 convidados.</p></details>
+      <details><summary>Vocês atendem alergias e restrições alimentares?</summary><p>Marque “Alergia alimentar” no pedido de orçamento. O cardápio é ajustado antes de fechar a data.</p></details>
+      <details><summary>Posso mudar a data depois?</summary><p>Pode mudar uma vez, com 30 dias de antecedência, se a nova data estiver livre.</p></details>
+    </div>
+  </section>
+
+  <section class="faixa-noite" id="orcamento">
+    <div class="secao largura orcamento">
+      <div>
+        <h2 id="titulo-orcamento" tabindex="-1">Pedir orçamento</h2>
+        <p>Escolha a data e o número de convidados. A mensagem do WhatsApp sai pronta.</p>
+        <p class="nota">Nada do que você escolhe aqui é guardado ou enviado.</p>
+      </div>
+      <div class="cartao">
+        <noscript><p class="erro">Ative o JavaScript do navegador para montar a mensagem.</p></noscript>
+        <form id="form" novalidate autocomplete="off">
+          <div class="campo">
+            <label for="data">Data da festa</label>
+            <p class="dica" id="dica-data">Toque no campo para escolher o dia.</p>
+            <input type="date" id="data" required aria-describedby="dica-data erro-data">
+            <p class="erro" id="erro-data" hidden></p>
+            <label class="opcao"><input type="checkbox" id="sem-data">Ainda não sei a data</label>
+          </div>
+          <div class="campo">
+            <label for="convidados">Número de convidados</label>
+            <div class="contador">
+              <button type="button" data-passo="-10" aria-label="Diminuir 10 convidados">−</button>
+              <input type="text" inputmode="numeric" id="convidados" value="40" maxlength="16" aria-describedby="erro-convidados">
+              <button type="button" data-passo="10" aria-label="Aumentar 10 convidados">+</button>
+            </div>
+            <p class="erro" id="erro-convidados" hidden></p>
+            <button class="botao botao-linha usar-maximo" type="button" id="usar-maximo" hidden>Usar 120 convidados</button>
+          </div>
+          <div class="resumo" id="sugestao" aria-live="polite" hidden>
+            <p><b id="resumo-nome"></b><span id="resumo-limite"></span></p>
+            <p class="resumo-preco"><small>Preço de exemplo</small><b id="resumo-preco"></b></p>
+          </div>
+          <fieldset>
+            <legend>Quer falar sobre algo mais? <span>Opcional</span></legend>
+            <label class="opcao"><input type="checkbox" name="assunto" value="alergia alimentar">Alergia alimentar</label>
+            <label class="opcao"><input type="checkbox" name="assunto" value="acessibilidade">Acessibilidade</label>
+          </fieldset>
+          <button class="botao" type="submit">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+            Montar mensagem do WhatsApp
+          </button>
+        </form>
+        <div class="resultado" id="resultado" tabindex="-1" role="region" aria-labelledby="titulo-resultado" hidden>
+          <h3 id="titulo-resultado">Sua mensagem está pronta</h3>
+          <p class="mensagem" id="mensagem"></p>
+          <p class="nota">Demonstração: o WhatsApp não abre e nada foi enviado. No site de um buffet real, este botão abriria a conversa com esta mensagem.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="largura">
+    <p><b>Site de demonstração: este buffet não existe.</b></p>
+    <p>Nome, endereço, pacotes e preços são inventados. Ilustrações feitas para este projeto.</p>
+  </div>
+</footer>
+
+<div class="fixo" id="fixo"><a class="botao" href="#orcamento">Pedir orçamento</a></div>
+<script src="script.js"></script>
+</body>
+</html>
